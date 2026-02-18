@@ -45,3 +45,4 @@ uvicorn backend.main:app --reload
 - 강화 실패 시 해당 원소 강화 단계는 유지
 - 원소 5종(물/불/바람/전기/땅)을 각각 +15까지 달성
 - FastAPI가 정적 파일(`static`)과 API를 함께 서빙
+# game_s
