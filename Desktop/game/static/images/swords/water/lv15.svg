@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="물 원소 검 +15">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="rgb(33,57,84)"/>
+      <stop offset="100%" stop-color="rgb(56,100,169)"/>
+    </linearGradient>
+    <linearGradient id="blade" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="rgb(237,247,254)"/>
+      <stop offset="100%" stop-color="rgb(84,198,249)"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6.25" flood-color="rgb(157,222,252)" flood-opacity="0.80"/>
+    </filter>
+  </defs>
+  <rect width="256" height="256" rx="24" fill="url(#bg)"/>
+  <circle cx="32" cy="40" r="2" fill="rgb(157,222,252)" opacity="0.24"/><circle cx="51" cy="63" r="3" fill="rgb(157,222,252)" opacity="0.35"/><circle cx="70" cy="86" r="4" fill="rgb(157,222,252)" opacity="0.46"/><circle cx="89" cy="109" r="2" fill="rgb(157,222,252)" opacity="0.57"/><circle cx="108" cy="132" r="3" fill="rgb(157,222,252)" opacity="0.68"/><circle cx="127" cy="155" r="4" fill="rgb(157,222,252)" opacity="0.24"/><circle cx="146" cy="58" r="2" fill="rgb(157,222,252)" opacity="0.35"/><circle cx="165" cy="81" r="3" fill="rgb(157,222,252)" opacity="0.46"/><circle cx="184" cy="104" r="4" fill="rgb(157,222,252)" opacity="0.57"/><circle cx="203" cy="127" r="2" fill="rgb(157,222,252)" opacity="0.68"/><circle cx="32" cy="150" r="3" fill="rgb(157,222,252)" opacity="0.24"/><circle cx="51" cy="53" r="4" fill="rgb(157,222,252)" opacity="0.35"/><circle cx="70" cy="76" r="2" fill="rgb(157,222,252)" opacity="0.46"/><circle cx="89" cy="99" r="3" fill="rgb(157,222,252)" opacity="0.57"/><circle cx="108" cy="122" r="4" fill="rgb(157,222,252)" opacity="0.68"/><circle cx="127" cy="145" r="2" fill="rgb(157,222,252)" opacity="0.24"/><circle cx="146" cy="48" r="3" fill="rgb(157,222,252)" opacity="0.35"/>
+  <path d="M44 118c26-35 58 35 90-6 24-10 44 2 78-14" stroke="rgb(157,222,252)" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.80"/>
+  <ellipse cx="128" cy="58" rx="66" ry="27" fill="none" stroke="rgb(157,222,252)" stroke-width="4" opacity="0.75"/>
+  <g filter="url(#glow)">
+    <path d="M126 20h4l20 122-22 24-22-24z" fill="url(#blade)"/>
+    <rect x="74" y="154" width="108" height="12" rx="6" fill="rgb(157,222,252)"/>
+    <rect x="116" y="166" width="24" height="58" rx="8" fill="rgb(199,234,253)"/>
+  </g>
+</svg>

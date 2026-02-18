@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="전기 원소 검">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#10102a"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="blade" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#a5b4fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="26" fill="url(#bg)"/>
+  <path d="M126 20h4l18 120-20 22-20-22z" fill="url(#blade)"/>
+  <rect x="78" y="154" width="100" height="12" rx="6" fill="#818cf8"/>
+  <rect x="116" y="166" width="24" height="52" rx="8" fill="#c4b5fd"/>
+  <path d="M54 74l20 10-14 16 24 12" stroke="#c4b5fd" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M194 58l-14 16 20 10-16 16" stroke="#a5b4fc" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <circle cx="198" cy="126" r="6" fill="#e0e7ff"/>
+</svg>

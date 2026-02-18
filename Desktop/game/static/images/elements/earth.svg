@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="땅 원소 검">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#1f1a12"/>
+      <stop offset="100%" stop-color="#4d3a1f"/>
+    </linearGradient>
+    <linearGradient id="blade" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#a3a3a3"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="26" fill="url(#bg)"/>
+  <path d="M126 20h4l18 120-20 22-20-22z" fill="url(#blade)"/>
+  <rect x="78" y="154" width="100" height="12" rx="6" fill="#d6b46d"/>
+  <rect x="116" y="166" width="24" height="52" rx="8" fill="#e5d39a"/>
+  <path d="M46 196l22-16 18 20 20-14 18 12 18-14 24 20" fill="none" stroke="#bfa76a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="184" cy="82" r="10" fill="#84cc16" opacity=".75"/>
+</svg>

@@ -1,0 +1,170 @@
+:root {
+  --bg: #f3f4f6;
+  --card: #ffffff;
+  --primary: #0f766e;
+  --text: #111827;
+  --muted: #475569;
+  --border: #d1d5db;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Pretendard", "Noto Sans KR", sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at 20% 20%, #d1fae5, transparent 35%),
+              radial-gradient(circle at 80% 30%, #bfdbfe, transparent 35%),
+              var(--bg);
+}
+
+.container {
+  max-width: 760px;
+  margin: 40px auto;
+  padding: 0 16px 40px;
+}
+
+h1 {
+  margin: 0;
+}
+
+.desc {
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  margin-top: 18px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.audio-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.volume-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+#volumeSlider {
+  width: 140px;
+}
+
+#volumeLabel {
+  min-width: 38px;
+}
+
+.element-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.element-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 124px;
+}
+
+.element-btn img {
+  width: 54px;
+  height: 54px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.element-label {
+  font-weight: 700;
+}
+
+.element-btn.selected {
+  outline: 3px solid rgba(15, 118, 110, 0.35);
+  outline-offset: 2px;
+}
+
+.preview-box {
+  margin-top: 8px;
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+#swordPreview {
+  width: 96px;
+  height: 96px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  background: #0b1220;
+}
+
+#previewLabel {
+  margin: 0;
+  font-weight: 700;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  background: var(--primary);
+  color: white;
+  padding: 10px 14px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(0.95);
+}
+
+button:disabled {
+  background: #64748b;
+  cursor: not-allowed;
+}
+
+#message {
+  margin: 14px 0 8px;
+  font-weight: 600;
+}
+
+#rateHint,
+#status {
+  color: var(--muted);
+}
+
+#logList {
+  padding-left: 20px;
+  margin: 0;
+}
+
+#logList li {
+  margin: 6px 0;
+}

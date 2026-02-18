@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>원소 검 강화 게임</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>원소 검 강화 게임</h1>
+    <p class="desc">물/불/바람/전기/땅 각 원소를 +15까지 강화하세요.</p>
+
+    <section class="card">
+      <div class="top-row">
+        <button id="newGameBtn">새 게임 시작</button>
+        <p id="status">완료 원소: 0 / 5</p>
+      </div>
+
+      <div class="audio-row" aria-label="오디오 설정">
+        <button id="toggleBgmBtn" type="button">BGM: ON</button>
+        <button id="toggleSfxBtn" type="button">효과음: ON</button>
+        <label class="volume-control" for="volumeSlider">
+          볼륨
+          <input id="volumeSlider" type="range" min="0" max="100" value="70" />
+          <span id="volumeLabel">70%</span>
+        </label>
+      </div>
+
+      <div id="elementGrid" class="element-grid">
+        <button class="element-btn" data-element="water">
+          <img src="/images/swords/water/lv0.svg" alt="물 원소 검 +0" />
+          <span class="element-label">물 +0</span>
+        </button>
+        <button class="element-btn" data-element="fire">
+          <img src="/images/swords/fire/lv0.svg" alt="불 원소 검 +0" />
+          <span class="element-label">불 +0</span>
+        </button>
+        <button class="element-btn" data-element="wind">
+          <img src="/images/swords/wind/lv0.svg" alt="바람 원소 검 +0" />
+          <span class="element-label">바람 +0</span>
+        </button>
+        <button class="element-btn" data-element="electric">
+          <img src="/images/swords/electric/lv0.svg" alt="전기 원소 검 +0" />
+          <span class="element-label">전기 +0</span>
+        </button>
+        <button class="element-btn" data-element="earth">
+          <img src="/images/swords/earth/lv0.svg" alt="땅 원소 검 +0" />
+          <span class="element-label">땅 +0</span>
+        </button>
+      </div>
+
+      <div class="preview-box">
+        <img id="swordPreview" src="/images/swords/water/lv0.svg" alt="현재 검 이미지" />
+        <p id="previewLabel">현재 검: 물 +0</p>
+      </div>
+
+      <p id="message">먼저 새 게임을 시작하세요.</p>
+      <p id="rateHint">현재 강화 확률: -</p>
+    </section>
+
+    <section class="card">
+      <h2>강화 로그</h2>
+      <ul id="logList"></ul>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

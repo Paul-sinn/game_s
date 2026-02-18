@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="바람 원소 검 +1">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="rgb(11,33,27)"/>
+      <stop offset="100%" stop-color="rgb(22,85,47)"/>
+    </linearGradient>
+    <linearGradient id="blade" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="rgb(221,252,231)"/>
+      <stop offset="100%" stop-color="rgb(75,222,129)"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="0" stdDeviation="1.35" flood-color="rgb(136,239,173)" flood-opacity="0.26"/>
+    </filter>
+  </defs>
+  <rect width="256" height="256" rx="24" fill="url(#bg)"/>
+  <circle cx="32" cy="40" r="2" fill="rgb(136,239,173)" opacity="0.24"/><circle cx="51" cy="63" r="3" fill="rgb(136,239,173)" opacity="0.35"/><circle cx="70" cy="86" r="4" fill="rgb(136,239,173)" opacity="0.46"/>
+  <path d="M28 98c34-22 74-10 106-20" stroke="rgb(136,239,173)" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.38"/>
+  
+  <g filter="url(#glow)">
+    <path d="M126 20h4l20 122-22 24-22-24z" fill="url(#blade)"/>
+    <rect x="74" y="154" width="108" height="12" rx="6" fill="rgb(136,239,173)"/>
+    <rect x="116" y="166" width="24" height="58" rx="8" fill="rgb(198,248,216)"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="땅 원소 검 +1">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="rgb(33,28,19)"/>
+      <stop offset="100%" stop-color="rgb(79,60,32)"/>
+    </linearGradient>
+    <linearGradient id="blade" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="rgb(254,243,200)"/>
+      <stop offset="100%" stop-color="rgb(181,152,90)"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="0" stdDeviation="1.35" flood-color="rgb(217,189,122)" flood-opacity="0.26"/>
+    </filter>
+  </defs>
+  <rect width="256" height="256" rx="24" fill="url(#bg)"/>
+  <circle cx="32" cy="40" r="2" fill="rgb(217,189,122)" opacity="0.24"/><circle cx="51" cy="63" r="3" fill="rgb(217,189,122)" opacity="0.35"/><circle cx="70" cy="86" r="4" fill="rgb(217,189,122)" opacity="0.46"/>
+  <path d="M46 194l22-16 18 20 20-14 18 12 18-14 24 20" stroke="rgb(217,189,122)" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.38"/>
+  
+  <g filter="url(#glow)">
+    <path d="M126 20h4l20 122-22 24-22-24z" fill="url(#blade)"/>
+    <rect x="74" y="154" width="108" height="12" rx="6" fill="rgb(217,189,122)"/>
+    <rect x="116" y="166" width="24" height="58" rx="8" fill="rgb(244,229,179)"/>
+  </g>
+</svg>
